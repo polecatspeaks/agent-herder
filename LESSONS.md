@@ -272,3 +272,29 @@ the workforce evaporates nightly, the written system is the only system that sur
 *Scar: a design claimed two scripts "call themselves the harness". A grep returned zero
 occurrences in both files. The claim was inherited across six revisions because nobody opened
 the file.*
+
+## 16. A log of what is done cannot show what is missing
+
+The conductor's own working state is a rung too, and it obeys lesson 9: anything not written
+into its carrier does not exist after the next handoff. A long session hands off to itself
+every time its context is compacted, and a summary keeps what was recent, not what was owed.
+
+- **Keep a ledger, not only a log.** A log is a list of what happened. A ledger is every
+  planned unit - every car, every gate, every release step - each with a state. Only the
+  second one can show a hole.
+- **Seed the ledger from the plan, not from memory.** The plan's schedule table is the
+  source. The ledger restates it in status form.
+- **Answer "what is next" from the ledger.** Never from recall, and never from a summary of
+  the session. Update it in the same step as every merge.
+- **Before the last step of a train, re-read the plan's schedule.** The cheapest check there
+  is, and the one that caught this.
+
+*Scar: a nine-car train, late on a long day. The conductor's notes were a running log of
+merges, reviews and rulings. A context summary kept the recent work and dropped two cars that
+had not started: the user guide and the release job. For about an hour the conductor told the
+owner "next is the tester build". No gate fired, because every gate was watching a diff and
+none was watching the list. It was caught only when the conductor opened the plan to set up
+the build and found the schedule table still listed both cars. Nothing shipped wrong; an hour
+of false status did.*
+
+**The tell:** your status reports get shorter while the plan does not.
