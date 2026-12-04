@@ -1,0 +1,21 @@
+name: A new scar
+description: Something went wrong in your shop and you think the lesson belongs here.
+labels: ["scar"]
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: What happened?
+      description: Tell the story. Leave out company names, system names, and customer data.
+    validations:
+      required: true
+  - type: textarea
+    id: class
+    attributes:
+      label: What kind of mistake is it?
+      description: Name the class, not just this one case. Would you spot it in a different project?
+  - type: textarea
+    id: guard
+    attributes:
+      label: What would have caught it?
+      description: A check, a gate, a template section, a hook.

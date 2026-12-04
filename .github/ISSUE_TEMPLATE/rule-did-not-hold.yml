@@ -1,0 +1,23 @@
+name: A rule did not hold up
+description: You tried a rule from this kit and it failed, or it cost more than it caught.
+labels: ["scar"]
+body:
+  - type: input
+    id: rule
+    attributes:
+      label: Which rule or file?
+      placeholder: "LESSONS.md #4, or process/doctrine.md 'Honest stops'"
+    validations:
+      required: true
+  - type: textarea
+    id: story
+    attributes:
+      label: What happened?
+      description: Tell the story. Leave out company names, system names, and customer data.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What would you change?
+      description: A new wording, a limit on when the rule applies, or dropping it.
