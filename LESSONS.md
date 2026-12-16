@@ -328,3 +328,35 @@ reviews that have no test to lean on and released it for small riders. A rule ne
 a misremembered reason, and budget was being spent where it bought nothing.*
 
 **The tell:** every dispatch in your log names the same model.
+
+## 18. A verdict that is not recorded when it lands cannot be counted later
+
+Record every review round where the work is tracked, in a fixed shape, the moment the
+verdict arrives. The reviewer writes the record; the reviewed party posts it unchanged.
+
+*Scar: a skeptic asked a fair question of a shop running this doctrine: "If every decision
+goes to a model whose whole job is to rip it apart, it will find something regardless. How
+many of those binding REJECTs were actually right?" The shop could not answer from its own
+record. Verdicts lived in spec review sections, commit messages, ticket comments and chat.
+A census had to rebuild about 280 review rounds by hand, and was itself rejected by its
+reviewer for missing at least 31 rounds, most of them approvals. Where the review text had
+been kept, about 72% of REJECTs had proof on record beyond the author agreeing. Where only
+a merge message survived, about 5% did. **The count measured the record, not the reviews.***
+
+Three things the record could not show at all, and now must:
+
+- **Whether an APPROVE found nothing.** Most approvals never stated their Minor count, so
+  nobody could say if a reviewer ever passed work clean on a first read.
+- **Who made the proof.** A failing test written by the fixer after the REJECT and a
+  failure the reviewer made happen were written down the same way. They are not the same.
+- **Whether a finding was wrong.** There was no place to write it, so the count of wrong
+  REJECTs was zero by construction.
+
+**And the first draft of the rule repeated lesson 7.** It had the conductor fill in the
+record. The conductor is usually the party under review. The fix was one sentence: the
+reviewer writes the block, the conductor pastes it.
+
+The same day the rule was first used, it earned its keep twice: a reviewer's probe output
+sat only in a scratch folder until the rule asked for it to be pasted, and two defects that
+passed both review rounds and were caught by a third reader were written down as a miss,
+where before they would have vanished.

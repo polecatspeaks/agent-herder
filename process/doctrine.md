@@ -80,6 +80,46 @@ becomes a blocking test with its negative branch named.
   verdict into a plan.
 - **A REJECT is a success outcome.** Scorecards count catches, not friction.
 
+## Every review round lands a verdict record
+
+The dispatch rules say to record both models and the catch. This says where, and in what
+shape. One record per review round, on the work's ticket (or wherever your tracker keeps
+the work), posted in the same step the verdict arrives and before anyone acts on it.
+
+**The reviewer writes the record, as the last thing in its verdict. The conductor posts it
+unchanged.** The conductor is often the reviewed party, so it never fills in the counts,
+findings or proof lines (lesson 7). It adds only the `Outcome` lines, later, as a reply.
+Every review brief asks for the block.
+
+```
+Verdict-Record: <artifact> round <n> (first pass | re-review)
+Models: author <model>, reviewer <model>
+Verdict: APPROVE | REJECT    Majors: <n>    Minors: <n>
+Findings: <ID> one line each, or "none"
+Proof: <ID> reviewer made it fail | fixer's test | file opened | field or CI | none
+Outcome: <ID> fixed in <commit> | overruled by <ruling> | withdrawn | open
+Full text: <where the whole verdict lives>
+```
+
+- `Minors: 0` is written out. An APPROVE with no Minor count is an incomplete record.
+- `Proof: none` is an honest answer: the finding rests on the reviewer's word.
+- `Proof` says who made it. A test the fixer wrote after the REJECT is weaker than a
+  failure the reviewer made happen. Never merge the two.
+- `Proof` says what was run or opened and what it showed, in words a reader of the ticket
+  can check. A path to a scratch file is not proof: scratch gets cleared. Paste short raw
+  output under the record.
+- `withdrawn` is a success outcome. A finding shown wrong is recorded as wrong, with what
+  showed it. Without this slot a wrong finding leaves no trace, and "no REJECT was ever
+  wrong" only means none was written down.
+- A defect that passed a review and was caught later is added to that review's record as
+  a miss.
+- The spec or design keeps its own review record; the ticket holds the summary and points
+  at it. `scripts/Land-Verdict.ps1` keeps the full text verbatim. The two do different
+  jobs: one keeps the words, the other makes them countable.
+- A small rider writes the same lines. They are short when there is one finding.
+
+Scar: [lesson 18](../LESSONS.md).
+
 ## The swirl-and-churn trigger
 
 Escalate to the human rather than dispatching another round when any two of: counts stop
