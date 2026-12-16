@@ -298,3 +298,33 @@ the build and found the schedule table still listed both cars. Nothing shipped w
 of false status did.*
 
 **The tell:** your status reports get shorter while the plan does not.
+
+## 17. Choose the model per job, and write down why a rule exists
+
+Two rules, one scar.
+
+- **The strongest model is a choice, not a default.** Pick the cheapest model that does that
+  job well, and still name it on every dispatch. Review is the binding cost of this way of
+  working, so a default of "strongest everywhere" spends the budget on the reviews that
+  needed it least.
+- **Keep cross-model pairing where it earns its cost.** A reviewer that is the same model as
+  the author shares the author's blind spots. That matters most where nothing executable
+  settles the question: designs, specs, plans, and the whole-branch gate. On a small rider
+  with a failing-test-first fix, the test does most of that work, so the pairing is the
+  conductor's call.
+- **Record the models and the catch with every verdict.** Author's model, reviewer's model,
+  what was caught. Without that record, the pairing rule can only be argued about. With it,
+  the rule can be tightened or pruned on evidence.
+- **A rule carries its reason in writing, next to the rule.** When someone proposes to retire
+  a rule, show them the recorded reason before acting on the recalled one.
+
+*Scar: two small riders in one afternoon, each a one-file fix with a failing test, each given
+the strongest model as its reviewer because that was the habit. The owner asked why. In the
+same conversation he proposed dropping the "reviewer is never the author's model" rule,
+recalling its scar as an old stall caused by agents spawning agents. That scar belonged to a
+different rule, one already retired once the toolset made nesting impossible. The pairing
+rule's recorded reason was same-model blind spots. Shown the record, he kept the rule for the
+reviews that have no test to lean on and released it for small riders. A rule nearly died of
+a misremembered reason, and budget was being spent where it bought nothing.*
+
+**The tell:** every dispatch in your log names the same model.

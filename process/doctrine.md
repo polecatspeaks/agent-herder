@@ -101,6 +101,17 @@ actor shares that identity.
 ## Dispatch rules
 
 - **Name the model explicitly on every dispatch.** Never let a subagent default.
+- **Pick the cheapest model that does that job well.** The strongest tier is a choice, not a
+  default. A one-file fix with a failing test does not need it, as author or as reviewer.
+- **Pair across models where nothing executable settles the review.** For a design, spec, plan
+  or whole-branch review, the reviewer's model is never the author's model: the same model
+  shares the author's blind spots. For a small rider with a failing-test-first fix, the test
+  settles most of it, so the reviewer's model is the conductor's call, same or different.
+- **Whole-branch gates default to the strongest tier.** The conductor may name another model
+  and records why.
+- **Record the models with the verdict.** Every review notes the author's model, the
+  reviewer's model and what the review caught. That record is how this rule gets tightened or
+  pruned on evidence (lesson 17).
 - **No nested delegation, structurally** - enforce by TOOLSET (the implementer agent type
   simply has no dispatch tool), not by prose.
 - **Verify the base before any edit.** Every brief mandates checking the base commit and
@@ -169,7 +180,8 @@ code and fixtures, and a rewrite comes out cleaner and KNOWS LESS.
 
 ## Cost discipline
 
-Every proposal carries a cost line: expected dispatch count, model mix, size class. The budget
+Every proposal carries a cost line: expected dispatch count, model mix, size class. The model
+mix is chosen per job, cheapest tier that does it well (see Dispatch rules). The budget
 owner approves spend **before** dispatch. Exceeding a window is a decision made beforehand,
 never a discovery on the bill. Split work at clean boundaries only - an implementer and its
 review are one unit.
