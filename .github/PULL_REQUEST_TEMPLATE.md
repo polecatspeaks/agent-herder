@@ -15,7 +15,7 @@ Issue:
 
 ## Checklist
 
-- [ ] Every document I added or edited starts with a `Status:` line (`Current`, `Done`, `Superseded`, or `Open`).
+- [ ] Every document I added or edited starts with a `Status:` line (`Current`, `Done`, `Superseded`, or `Open`). Exceptions: `CODE_OF_CONDUCT.md` and GitHub-injected issue/PR templates.
 - [ ] I opened every link and file path I cite.
 - [ ] I left out company names, system names, and customer data.
 - [ ] If I touched the plain-words parts of the README, they are still short, simple sentences.
