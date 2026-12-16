@@ -33,6 +33,12 @@ Keep these habits when you edit:
 - Open every link and file path you cite before you send it.
 - Write the plain-words parts of the README in short, simple sentences.
 
+## Conduct and security
+
+Everyone who takes part here follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+Found a security problem? Do not open a public issue. See [SECURITY.md](SECURITY.md).
+
 ## License
 
 By contributing, you agree that your work is released under the MIT license of this repo.
